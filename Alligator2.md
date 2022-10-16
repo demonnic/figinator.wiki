@@ -1,1 +1,1 @@
-[[images/*.png]]
+[[images/alligator2.png]]
