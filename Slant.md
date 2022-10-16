@@ -1,0 +1,1 @@
+[[images/slant.png]]
