@@ -4,6 +4,12 @@ The primary usage documentation is available in the [README](https://github.com/
 
 This will primarily serve as a repository of what each font looks like so you can reference it outside of the client if you wish.
 
+## Fancy gradient examples
+
+Since I added the ability to use color gradients, I also added a page with some examples of its usage
+
+[GetFancy](./GetFancy.md)
+
 ## Font Pages
 
 [All](./All)
