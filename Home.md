@@ -8,7 +8,7 @@ This will primarily serve as a repository of what each font looks like so you ca
 
 Since I added the ability to use color gradients, I also added a page with some examples of its usage
 
-[GetFancy](./GetFancy.md)
+[GetFancy](./GetFancy)
 
 ## Font Pages
 
