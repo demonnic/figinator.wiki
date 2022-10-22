@@ -36,6 +36,6 @@ For a quick refresher on the formatting for the fancy stuff
 
 ## Gradient sampler
 
-And here are all the included gradients, applied to a figlet for "Gradient"
+And here are all the included gradients, applied horizontally to a figlet for "Gradient"
 
 [[images/gradients.png]]
